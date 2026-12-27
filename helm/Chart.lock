@@ -7,6 +7,6 @@ dependencies:
   version: 1.19.0-rc.11
 - name: onecx-shell-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 3.13.0-rc.94
-digest: sha256:fde45dbdde3e7b20df67e0e931a2092f792bda7cbe5ea1ae046ba17e31d1a02e
-generated: "2026-12-27T09:13:07.585653895Z"
+  version: 3.13.0-rc.95
+digest: sha256:16d3e59d465bca43b6dd1e60ffd9c2cebaf977e908fafcc8d3be68953f04f577
+generated: "2026-12-27T09:22:42.987326829Z"
